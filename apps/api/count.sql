@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM \" "Product\;  ; npx prisma db execute --url \postgresql://neondb_owner:npg_klSPR4gnvAu2@ep-wandering-sea-ad00psoh.c-2.us-east-1.aws.neon.tech/neondb?sslmode=require\ --file count.sql

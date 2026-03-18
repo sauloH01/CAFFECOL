@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Debug
+npm-debug.log*
+
+# Prisma
+apps/api/prisma/migrations/**/migration_lock.toml
+
+# Expo
+apps/mobile/.expo/
+apps/mobile/dist/
+
+# Coverage
+coverage/
